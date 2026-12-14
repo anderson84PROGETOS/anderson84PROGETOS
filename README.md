@@ -685,6 +685,9 @@ Gerenciador de Inicialização Avançado
 🔍 [***Monitor Netstat***](https://github.com/anderson84PROGETOS/anderson84PROGETOS/tree/meu-progetos/Monitor%20Netstat)
 Monitor Netstat
 
+🔍🔍 [analisador_pe](https://github.com/anderson84PROGETOS/anderson84PROGETOS/tree/meu-progetos/analisador_pe)
+analisador_pe
+
 
 ---
 
